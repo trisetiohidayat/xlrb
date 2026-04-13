@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  XBRL Instance Document — PT Test Tbk
+  Taxonomy: IDX Taxonomy 2020, General Industry Entry Point
+  Entry Point: E24 (General Industry) — Basic Industry, Pulp &amp; Paper subsektor
+  Laporan: Tahun 2012 (Annual)
+
+  Reference:
+    - Schema: TEST2012-12-31.xsd
+    - Formula Link: formula.xfdl (opsional)
+    - Kirim via: IDXnet — idxnet.idx.co.id
+-->
+<xbrl xmlns="http://www.xbrl.org/2003/instance"
+      xmlns:xlink="http://www.w3.org/1999/xlink"
+      xmlns:idx="https://www.idx.co.id/xbrl/taxonomy/2020-01-01"
+      xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+      xmlns:xbrli="http://www.xbrl.org/2003/instance"
+      xmlns:link="http://www.xbrl.org/2003/linkbase"
+      xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+      xmlns:xbrld="http://xbrl.org/2005/xbrld">
+
+  <!-- ============================================================
+       CONTEXT: Periode Laporan Berjalan (2012)
+       ============================================================ -->
+  <context id="current">
+    <entity>
+      <identifier scheme="http://www.idx.co.id/entity">TEST</identifier>
+    </entity>
+    <period>
+      <instant>2012-12-31</instant>
+    </period>
+  </context>
+
+  <!-- ============================================================
+       CONTEXT: Periode Laporan Sebelumnya (2011)
+       ============================================================ -->
+  <context id="prior">
+    <entity>
+      <identifier scheme="http://www.idx.co.id/entity">TEST</identifier>
+    </entity>
+    <period>
+      <instant>2011-12-31</instant>
+    </period>
+  </context>
+
+  <!-- ============================================================
+       UNIT: Mata Uang Rupiah Indonesia
+       ============================================================ -->
+  <unit id="U-IDR">
+    <measure>iso4217:IDR</measure>
+  </unit>
+
+  <!-- ============================================================
+       DATA DEI — DOCUMENT ENTITY INFORMATION
+       ============================================================ -->
+
+  <!-- Entity Name -->
+  <idx:EntityName contextRef="current">PT Test Tbk</idx:EntityName>
+  <idx:EntityName contextRef="prior">PT Test Tbk</idx:EntityName>
+
+  <!-- Entity Code &amp; Identification -->
+  <idx:EntityCode contextRef="current">TEST</idx:EntityCode>
+  <idx:EntityIdentificationNumber contextRef="current">111</idx:EntityIdentificationNumber>
+
+  <!-- Industry Classification -->
+  <idx:EntityMainIndustry contextRef="current">Umum / General</idx:EntityMainIndustry>
+  <idx:Sector contextRef="current">3. Basic Industry And Chemicals</idx:Sector>
+  <idx:Subsector contextRef="current">38. Pulp &amp; Paper</idx:Subsector>
+  <idx:SelectedAccountingStandards contextRef="current">SAK / PSAK</idx:SelectedAccountingStandards>
+
+  <!-- Entity Type -->
+  <idx:TypeOfEntity contextRef="current">Local Company - Indonesia Jurisdiction</idx:TypeOfEntity>
+  <idx:TypeOfListedSecurities contextRef="current">Saham / Stock</idx:TypeOfListedSecurities>
+  <idx:TypeOfBoardOnWhichEntityIsListed contextRef="current">Utama / Main</idx:TypeOfBoardOnWhichEntityIsListed>
+
+  <!-- Financial Statements Type -->
+  <idx:WhetherFinancialStatementsOfAnIndividualEntityOrAGroupOfEntities contextRef="current">
+    Entitas grup / Group entity
+  </idx:WhetherFinancialStatementsOfAnIndividualEntityOrAGroupOfEntities>
+  <idx:PeriodOfFinancialStatementsSubmissions contextRef="current">Tahunan / Annual</idx:PeriodOfFinancialStatementsSubmissions>
+
+  <!-- Reporting Period — Current Year -->
+  <idx:CurrentPeriodStartDate contextRef="current">2012-01-01</idx:CurrentPeriodStartDate>
+  <idx:CurrentPeriodEndDate contextRef="current">2012-12-31</idx:CurrentPeriodEndDate>
+
+  <!-- Reporting Period — Prior Year -->
+  <idx:PriorYearEndDate contextRef="current">2011-12-31</idx:PriorYearEndDate>
+  <idx:PriorPeriodStartDate contextRef="current">2011-01-01</idx:PriorPeriodStartDate>
+  <idx:PriorPeriodEndDate contextRef="current">2011-12-31</idx:PriorPeriodEndDate>
+
+  <!-- Currency &amp; Rounding -->
+  <idx:DescriptionOfPresentationCurrency contextRef="current">Rupiah / IDR</idx:DescriptionOfPresentationCurrency>
+  <idx:LevelOfRoundingUsedInFinancialStatements contextRef="current">Satuan Penuh / Full Amount</idx:LevelOfRoundingUsedInFinancialStatements>
+
+  <!-- Audit Information -->
+  <idx:TypeOfReportOnFinancialStatements contextRef="current">Diaudit / Audited</idx:TypeOfReportOnFinancialStatements>
+  <idx:TypeOfAuditorsOpinion contextRef="current">Wajar Tanpa Pengecualian / Unqualified</idx:TypeOfAuditorsOpinion>
+  <idx:DateOfAuditorsOpinionOrResultOfReviewReport contextRef="current">2013-03-25</idx:DateOfAuditorsOpinionOrResultOfReviewReport>
+  <idx:CurrentYearAuditor contextRef="current">Public Accountant A</idx:CurrentYearAuditor>
+  <idx:NameOfCurrentYearAuditSigningPartner contextRef="current">John Doe</idx:NameOfCurrentYearAuditSigningPartner>
+  <idx:PriorYearAuditor contextRef="current">Public Accountant B</idx:PriorYearAuditor>
+  <idx:NameOfPriorYearAuditSigningPartner contextRef="current">Alice and Bob</idx:NameOfPriorYearAuditSigningPartner>
+
+  <!-- Regulatory Compliance -->
+  <idx:WhetherInComplianceWithBAPEPAMLKVIIIAG11Rules contextRef="current">Ya / Yes</idx:WhetherInComplianceWithBAPEPAMLKVIIIAG11Rules>
+  <idx:WhetherInComplianceWithBAPEPAMLKVIIIATwoRules contextRef="current">Ya / Yes</idx:WhetherInComplianceWithBAPEPAMLKVIIIATwoRules>
+
+  <!-- ============================================================
+       NERACA — LAPORAN POSISI KEUANGAN (BALANCE SHEET)
+       Sheet: BSLancar|TidakLancar
+       ============================================================ -->
+
+  <!-- --- ASET LANCAR --- -->
+
+  <!-- Kas dan Setara Kas -->
+  <idx:CashAndCashEquivalents
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">3337357407919</idx:CashAndCashEquivalents>
+  <idx:CashAndCashEquivalents
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2174560697339</idx:CashAndCashEquivalents>
+
+  <!-- Dana Terbatas Lancar / Restricted Funds (Current) -->
+  <idx:CurrentRestrictedFundsAndCurrentFinancialAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentRestrictedFundsAndCurrentFinancialAssets>
+  <idx:CurrentRestrictedFundsAndCurrentFinancialAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentRestrictedFundsAndCurrentFinancialAssets>
+
+  <!-- Aset Keuangan Lancar Lainnya -->
+  <idx:OtherCurrentFinancialAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">3603435991596</idx:OtherCurrentFinancialAssets>
+  <idx:OtherCurrentFinancialAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1671821100562</idx:OtherCurrentFinancialAssets>
+
+  <!-- Piutang Usaha — Pihak Ketiga -->
+  <idx:TradeReceivablesThirdParties
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">591205993335</idx:TradeReceivablesThirdParties>
+  <idx:TradeReceivablesThirdParties
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">561856099019</idx:TradeReceivablesThirdParties>
+
+  <!-- Piutang Usaha — Pihak Berelasi -->
+  <idx:TradeReceivablesRelatedParties
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">3171020453</idx:TradeReceivablesRelatedParties>
+  <idx:TradeReceivablesRelatedParties
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2779461708</idx:TradeReceivablesRelatedParties>
+
+  <!-- Piutang Lease — Bagian Lancar -->
+  <idx:CurrentFinanceLeaseReceivables
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentFinanceLeaseReceivables>
+  <idx:CurrentFinanceLeaseReceivables
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentFinanceLeaseReceivables>
+
+  <!-- Persediaan -->
+  <idx:Inventories
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:Inventories>
+  <idx:Inventories
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">4500000000000</idx:Inventories>
+
+  <!-- Beban Dibayar Dimuka — Lancar -->
+  <idx:CurrentPrepaidExpenses
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentPrepaidExpenses>
+  <idx:CurrentPrepaidExpenses
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:CurrentPrepaidExpenses>
+
+  <!-- Pajak Dibayar Dimuka -->
+  <idx:PrepaidTaxes
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">300000000000</idx:PrepaidTaxes>
+  <idx:PrepaidTaxes
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">250000000000</idx:PrepaidTaxes>
+
+  <!-- Aset Lancar Lainnya -->
+  <idx:OtherCurrentAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">200000000000</idx:OtherCurrentAssets>
+  <idx:OtherCurrentAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">150000000000</idx:OtherCurrentAssets>
+
+  <!-- TOTAL ASET LANCAR -->
+  <idx:CurrentAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">18957497482303</idx:CurrentAssets>
+  <idx:CurrentAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1478318749628</idx:CurrentAssets>
+
+  <!-- --- ASET TIDAK LANCAR --- -->
+
+  <!-- Piutang Lease — Bagian Tidak Lancar -->
+  <idx:NoncurrentFinanceLeaseReceivables
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:NoncurrentFinanceLeaseReceivables>
+  <idx:NoncurrentFinanceLeaseReceivables
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:NoncurrentFinanceLeaseReceivables>
+
+  <!-- Aset Tetap (PPE) -->
+  <idx:PropertyPlantAndEquipment
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">50000000000000</idx:PropertyPlantAndEquipment>
+  <idx:PropertyPlantAndEquipment
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">45000000000000</idx:PropertyPlantAndEquipment>
+
+  <!-- Aset Hak Guna (Right of Use) -->
+  <idx:RightOfUseAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:RightOfUseAssets>
+  <idx:RightOfUseAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:RightOfUseAssets>
+
+  <!-- Aset Tak Berwujud -->
+  <idx:IntangibleAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2000000000000</idx:IntangibleAssets>
+  <idx:IntangibleAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2000000000000</idx:IntangibleAssets>
+
+  <!-- Properti Investasi -->
+  <idx:InvestmentProperty
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1000000000000</idx:InvestmentProperty>
+  <idx:InvestmentProperty
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1000000000000</idx:InvestmentProperty>
+
+  <!-- Aset Pajak Tangguhan -->
+  <idx:DeferredTaxAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:DeferredTaxAssets>
+  <idx:DeferredTaxAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:DeferredTaxAssets>
+
+  <!-- Aset Tidak Lancar Lainnya -->
+  <idx:OtherNoncurrentAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:OtherNoncurrentAssets>
+  <idx:OtherNoncurrentAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:OtherNoncurrentAssets>
+
+  <!-- TOTAL ASET TIDAK LANCAR -->
+  <idx:NoncurrentAssets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">64000000000000</idx:NoncurrentAssets>
+  <idx:NoncurrentAssets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">58900000000000</idx:NoncurrentAssets>
+
+  <!-- TOTAL ASET -->
+  <idx:Assets
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">82957497482303</idx:Assets>
+  <idx:Assets
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">60378318749628</idx:Assets>
+
+  <!-- --- LIABILITAS LANCAR --- -->
+
+  <!-- Utang Usaha — Pihak Ketiga -->
+  <idx:TradePayablesThirdParties
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:TradePayablesThirdParties>
+  <idx:TradePayablesThirdParties
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">4500000000000</idx:TradePayablesThirdParties>
+
+  <!-- Utang Usaha — Pihak Berelasi -->
+  <idx:TradePayablesRelatedParties
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:TradePayablesRelatedParties>
+  <idx:TradePayablesRelatedParties
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:TradePayablesRelatedParties>
+
+  <!-- Utang Bank Jangka Pendek -->
+  <idx:ShortTermBankLoans
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">10000000000000</idx:ShortTermBankLoans>
+  <idx:ShortTermBankLoans
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">8000000000000</idx:ShortTermBankLoans>
+
+  <!-- Utang Lease — Bagian Lancar -->
+  <idx:CurrentLeaseLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentLeaseLiabilities>
+  <idx:CurrentLeaseLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:CurrentLeaseLiabilities>
+
+  <!-- Beban Yang Masih Harus Dibayar -->
+  <idx:AccruedExpenses
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1000000000000</idx:AccruedExpenses>
+  <idx:AccruedExpenses
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">800000000000</idx:AccruedExpenses>
+
+  <!-- Utang Pajak -->
+  <idx:TaxesPayable
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:TaxesPayable>
+  <idx:TaxesPayable
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:TaxesPayable>
+
+  <!-- Liabilitas Lancar Lainnya -->
+  <idx:OtherCurrentLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:OtherCurrentLiabilities>
+  <idx:OtherCurrentLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:OtherCurrentLiabilities>
+
+  <!-- TOTAL LIABILITAS LANCAR -->
+  <idx:CurrentLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">17500000000000</idx:CurrentLiabilities>
+  <idx:CurrentLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">14600000000000</idx:CurrentLiabilities>
+
+  <!-- --- LIABILITAS TIDAK LANCAR --- -->
+
+  <!-- Utang Bank Jangka Panjang -->
+  <idx:LongTermBankLoans
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">20000000000000</idx:LongTermBankLoans>
+  <idx:LongTermBankLoans
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">15000000000000</idx:LongTermBankLoans>
+
+  <!-- Utang Lease — Bagian Tidak Lancar -->
+  <idx:NoncurrentLeaseLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:NoncurrentLeaseLiabilities>
+  <idx:NoncurrentLeaseLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:NoncurrentLeaseLiabilities>
+
+  <!-- Liabilitas Pajak Tangguhan -->
+  <idx:DeferredTaxLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:DeferredTaxLiabilities>
+  <idx:DeferredTaxLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:DeferredTaxLiabilities>
+
+  <!-- Liabilitas Tidak Lancar Lainnya -->
+  <idx:OtherNoncurrentLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:OtherNoncurrentLiabilities>
+  <idx:OtherNoncurrentLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:OtherNoncurrentLiabilities>
+
+  <!-- TOTAL LIABILITAS TIDAK LANCAR -->
+  <idx:NoncurrentLiabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">26000000000000</idx:NoncurrentLiabilities>
+  <idx:NoncurrentLiabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">20900000000000</idx:NoncurrentLiabilities>
+
+  <!-- TOTAL LIABILITAS -->
+  <idx:Liabilities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">43500000000000</idx:Liabilities>
+  <idx:Liabilities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">35500000000000</idx:Liabilities>
+
+  <!-- --- EKUITAS --- -->
+
+  <!-- Modal Ditancang -->
+  <idx:IssuedCapital
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:IssuedCapital>
+  <idx:IssuedCapital
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:IssuedCapital>
+
+  <!-- Tambahan Modal Disetor -->
+  <idx:AdditionalPaidInCapital
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:AdditionalPaidInCapital>
+  <idx:AdditionalPaidInCapital
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:AdditionalPaidInCapital>
+
+  <!-- Selisih Kurs Penjabaran Laporan keuangan -->
+  <idx:ExchangeDifferenceOnTranslatingFinancialStatements
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:ExchangeDifferenceOnTranslatingFinancialStatements>
+  <idx:ExchangeDifferenceOnTranslatingFinancialStatements
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">300000000000</idx:ExchangeDifferenceOnTranslatingFinancialStatements>
+
+  <!-- Saldo Laba (Diretained Earnings) -->
+  <idx:RetainedEarnings
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">28957497482303</idx:RetainedEarnings>
+  <idx:RetainedEarnings
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">14578318749628</idx:RetainedEarnings>
+
+  <!-- TOTAL EKUITAS -->
+  <idx:Equity
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">39457497482303</idx:Equity>
+  <idx:Equity
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">24878318749628</idx:Equity>
+
+  <!-- TOTAL LIABILITAS + EKUITAS -->
+  <idx:LiabilitiesAndEquity
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">82957497482303</idx:LiabilitiesAndEquity>
+  <idx:LiabilitiesAndEquity
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">60378318749628</idx:LiabilitiesAndEquity>
+
+  <!-- ============================================================
+       LABA RUGI — PROFIT &amp; LOSS (Function After Tax)
+       ============================================================ -->
+
+  <!-- Penjualan dan Pendapatan Usaha -->
+  <idx:SalesAndRevenue
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">100000000000000</idx:SalesAndRevenue>
+  <idx:SalesAndRevenue
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">80000000000000</idx:SalesAndRevenue>
+
+  <!-- Beban Pokok Penjualan -->
+  <idx:CostOfSalesAndRevenue
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">70000000000000</idx:CostOfSalesAndRevenue>
+  <idx:CostOfSalesAndRevenue
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">60000000000000</idx:CostOfSalesAndRevenue>
+
+  <!-- LABA BRUTO -->
+  <idx:GrossProfit
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">30000000000000</idx:GrossProfit>
+  <idx:GrossProfit
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">20000000000000</idx:GrossProfit>
+
+  <!-- Beban Penjualan -->
+  <idx:SellingExpenses
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:SellingExpenses>
+  <idx:SellingExpenses
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">4000000000000</idx:SellingExpenses>
+
+  <!-- Beban Umum dan Administrasi -->
+  <idx:AdministrativeExpenses
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:AdministrativeExpenses>
+  <idx:AdministrativeExpenses
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">4000000000000</idx:AdministrativeExpenses>
+
+  <!-- LABA OPERASI -->
+  <idx:OperatingProfit
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">20000000000000</idx:OperatingProfit>
+  <idx:OperatingProfit
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">12000000000000</idx:OperatingProfit>
+
+  <!-- Beban Keuangan -->
+  <idx:FinanceCosts
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">3000000000000</idx:FinanceCosts>
+  <idx:FinanceCosts
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2500000000000</idx:FinanceCosts>
+
+  <!-- Pendapatan Keuangan -->
+  <idx:FinanceIncome
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1000000000000</idx:FinanceIncome>
+  <idx:FinanceIncome
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">800000000000</idx:FinanceIncome>
+
+  <!-- Bagian Laba Entitas Asosiasi -->
+  <idx:ShareOfProfitOfAssociates
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:ShareOfProfitOfAssociates>
+  <idx:ShareOfProfitOfAssociates
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">400000000000</idx:ShareOfProfitOfAssociates>
+
+  <!-- LABA SEBELUM PAJAK -->
+  <idx:ProfitBeforeTax
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">18500000000000</idx:ProfitBeforeTax>
+  <idx:ProfitBeforeTax
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">10200000000000</idx:ProfitBeforeTax>
+
+  <!-- Beban Pajak Penghasilan -->
+  <idx:IncomeTaxExpense
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">3000000000000</idx:IncomeTaxExpense>
+  <idx:IncomeTaxExpense
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2000000000000</idx:IncomeTaxExpense>
+
+  <!-- LABA PERIODE BERJALAN -->
+  <idx:ProfitForThePeriod
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">15500000000000</idx:ProfitForThePeriod>
+  <idx:ProfitForThePeriod
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">8200000000000</idx:ProfitForThePeriod>
+
+  <!-- ============================================================
+       LAPORAN PERUBAHAN EKUITAS (CHANGES OF EQUITY)
+       ============================================================ -->
+
+  <!-- Modal Awal -->
+  <idx:IssuedCapital
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:IssuedCapital>
+  <idx:IssuedCapital
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:IssuedCapital>
+
+  <!-- Dividen -->
+  <idx:DividendsPaid
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">1000000000000</idx:DividendsPaid>
+  <idx:DividendsPaid
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">500000000000</idx:DividendsPaid>
+
+  <!-- Total Laba Komprehensif -->
+  <idx:ComprehensiveIncome
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">15500000000000</idx:ComprehensiveIncome>
+  <idx:ComprehensiveIncome
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">8200000000000</idx:ComprehensiveIncome>
+
+  <!-- ============================================================
+       LAPORAN ARUS KAS (CASH FLOW STATEMENT)
+       Metode Tidak Langsung (Indirect Method)
+       ============================================================ -->
+
+  <!-- Arus Kas dari Aktivitas Operasional -->
+  <idx:CashFlowsFromUsedInOperatingActivities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">15000000000000</idx:CashFlowsFromUsedInOperatingActivities>
+  <idx:CashFlowsFromUsedInOperatingActivities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">10000000000000</idx:CashFlowsFromUsedInOperatingActivities>
+
+  <!-- Arus Kas dari Aktivitas Investasi -->
+  <idx:CashFlowsFromUsedInInvestingActivities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">8000000000000</idx:CashFlowsFromUsedInInvestingActivities>
+  <idx:CashFlowsFromUsedInInvestingActivities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">6000000000000</idx:CashFlowsFromUsedInInvestingActivities>
+
+  <!-- Arus Kas dari Aktivitas Pendanaan -->
+  <idx:CashFlowsFromUsedInFinancingActivities
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">5000000000000</idx:CashFlowsFromUsedInFinancingActivities>
+  <idx:CashFlowsFromUsedInFinancingActivities
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">4000000000000</idx:CashFlowsFromUsedInFinancingActivities>
+
+  <!-- Kenaikan Bersih Kas dan Setara Kas -->
+  <idx:NetIncreaseDecreaseInCashAndCashEquivalents
+    contextRef="current"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">2000000000000</idx:NetIncreaseDecreaseInCashAndCashEquivalents>
+  <idx:NetIncreaseDecreaseInCashAndCashEquivalents
+    contextRef="prior"
+    unitRef="U-IDR"
+    decimals="0"
+    sign="+">0</idx:NetIncreaseDecreaseInCashAndCashEquivalents>
+
+</xbrl>

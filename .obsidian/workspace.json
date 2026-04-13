@@ -1,0 +1,241 @@
+{
+  "main": {
+    "id": "49e61e97f222c5db",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f97cd516f1fe2e5",
+        "type": "tabs",
+        "dimension": 80.19538188277087,
+        "children": [
+          {
+            "id": "3feeab463aae76d1",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      },
+      {
+        "id": "f8007081bc6a7045",
+        "type": "tabs",
+        "dimension": 19.804618117229133,
+        "children": [
+          {
+            "id": "cfdbd337e4d426ac",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "332d037227ed2b72",
+    "type": "split",
+    "children": [
+      {
+        "id": "79f2dff5c34cbe93",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07ce05dea4bd3dd0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "253dad72d3b99e06",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5d83411d60358c5e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "42274f05dae5adac",
+    "type": "split",
+    "children": [
+      {
+        "id": "3e1043e61e9e0ab7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02fa35a5329d8b19",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "wiki/_overview.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for _overview"
+            }
+          },
+          {
+            "id": "b9b5d8ca75bab3ce",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "wiki/_overview.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from _overview"
+            }
+          },
+          {
+            "id": "8b0fe06794fbb670",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4c846d6b28c0fcc5",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "fa720547760d8cb8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "wiki/_overview.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of _overview"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "3feeab463aae76d1",
+  "lastOpenFiles": [
+    "wiki/concepts/xbrl-audit-assurance.md",
+    "wiki/concepts/xbrl-regtech.md",
+    "wiki/concepts/xbrl-open-data-public-ecosystem.md",
+    "wiki/concepts/xbrl-viewer-architecture-deep-dive.md",
+    "wiki/concepts/xbrl-semantic-web-linked-data.md",
+    "wiki/concepts/xbrl-blockchain-integration.md",
+    "wiki/concepts/xbrl-international.md",
+    "wiki/concepts/xbrl-data-quality-deep-dive.md",
+    "wiki/synthesis/xbrl-database-schema-design.md",
+    "wiki/tools/arelle-cli-quick-reference.md",
+    "wiki/concepts/xbrl-global-ledger-xbrl-gl.md",
+    "wiki/concepts/xbrl-indonesia-capital-market-regulations.md",
+    "wiki/synthesis/xbrl-indonesia-pipeline-architecture.md",
+    "wiki/concepts/xbrl-idxnet-technical-deep-dive.md",
+    "wiki/concepts/xbrl-data-exchange-formats.md",
+    "wiki/concepts/formula-asersi-xbrl.md",
+    "wiki/tools/arelle-cli-workflow.md",
+    "wiki/synthesis/xbrl-standards-evolution.md",
+    "wiki/synthesis/idx-xbrl-analisis-mendalam.md",
+    "wiki/synthesis/xbrl-indonesian-company-analysis.md",
+    "wiki/concepts/xbrl-financial-ratio-analysis.md",
+    "wiki/entities/indonesia-regulatory-landscape.md",
+    "wiki/tools/arelle-web-service-api.md",
+    "raw/assets/xbrl-manfaat.png",
+    "raw/assets/xbrl-flow-in-indonesian.png",
+    "raw/assets/summary.pdf",
+    "raw/assets/06_instance_illustration.pdf",
+    "raw/assets/02_summary-information.pdf",
+    "wiki/tools/xbrl-quick-reference.md",
+    "wiki/tools/xbrl-parsers-tools.md",
+    "wiki/tools/arelle-python-api-tutorial.md",
+    "raw/xbrl_dev2/crawl_techspecs2.json",
+    "raw/xbrl_dev2/crawl_techspecs1.json",
+    "raw/xbrl_dev2",
+    "raw/xbrl_pipeline/crawl_pipeline3.json",
+    "raw/xbrl_pipeline/crawl_pipeline2.json",
+    "raw/xbrl_pipeline/crawl_pipeline1.json",
+    "raw/xbrl_pipeline"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "xbrl_what": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.xbrl.org/the-standard/what/introducing-the-oim/"
+  },
+  "ixbrl_page": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.esma.europa.eu/document/esef-reporting-manual"
+  },
+  "oim_page": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.xbrl.org/the-standard/what/ixbrl/"
+  },
+  "keyconcepts": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://arelle.readthedocs.io/en/latest/esef.html"
+  },
+  "how_works": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.xbrl.org/the-standard/what/key-concepts-in-xbrl/"
+  },
+  "esef_page": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.xbrl.org/the-standard/what/how-the-xbrl-standard-works/"
+  },
+  "arelle_ixbrl": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://www.xbrl.org/the-standard/what/what-is-xbrl/"
+  },
+  "arelle_esef": {
+    "success": false,
+    "status": 200,
+    "markdown": "\n",
+    "url": "https://arelle.readthedocs.io/en/latest/plugins/popular/arelle_ixbrl_viewer.html"
+  }
+}
